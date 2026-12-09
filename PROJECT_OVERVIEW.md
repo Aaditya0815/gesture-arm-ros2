@@ -1,6 +1,6 @@
 # Project Overview
 ## Gesture-Controlled Robotic Arm Simulation
-**Aaditya Sabharwal | Thapar Institute of Engineering & Technology | RAI Workshop 2025**
+**Aaditya Sabharwal | Thapar Institute of Engineering & Technology | Orangewood Labs Training (TIET RAI 2026)**
 
 ---
 
